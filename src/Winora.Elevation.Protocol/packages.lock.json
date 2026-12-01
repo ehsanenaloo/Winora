@@ -10,17 +10,17 @@
       },
       "System.Security.Cryptography.Cose": {
         "type": "Direct",
-        "requested": "[10.0.12, )",
-        "resolved": "10.0.12",
-        "contentHash": "HwChs+Vs0sd76fUR4MH1inZZHn4E6GDtstEP8TwNHqA51GQnoC9agOXfLqOM7TNR+02MUN7YY/4hweGeM47xFQ==",
+        "requested": "[11.0.0, )",
+        "resolved": "11.0.0",
+        "contentHash": "suiLSR56uRhRE8GaswEZu4hNF0Qc79e/q+3penKoRL8WtJLlTChw+Rzd24lLNufJxGq+cUn8YDB1sr5ftAqWRw==",
         "dependencies": {
-          "System.Formats.Cbor": "10.0.12"
+          "System.Formats.Cbor": "11.0.0"
         }
       },
       "System.Formats.Cbor": {
         "type": "Transitive",
-        "resolved": "10.0.12",
-        "contentHash": "CGIkyGIf3UWBFmYJrFJ7FIxQ++3h5yDcDXwyQ0sOH4+5EJK04XMVU+hyy1Q8mTUsWLXz6/ydq1ln9SPutxFVoQ=="
+        "resolved": "11.0.0",
+        "contentHash": "2ULEPU67LRt4YVwBnCk1OhjsJspIBzg1JlDkN2hnZm9im3fC9bSbVQorLraOIcLMlA6/8eWQG1fjTpurHkIFZw=="
       },
       "winora.domain": {
         "type": "Project"
